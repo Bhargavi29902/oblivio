@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+/* =========================================
+   OBLIVIO — MIDNIGHT LUXE DESIGN SYSTEM
+   ========================================= */
+
+:root {
+  font-family: 'Inter', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Dark theme */
+  --midnight-950: #0B1020;
+  --midnight-900: #101426;
+  --slate-800: #202840;
+  --slate-700: #303A55;
+
+  --violet-600: #8064E9;
+  --violet-300: #B8A3FF;
+  --gold-400: #D6B978;
+
+  --cloud-50: #F4F2FA;
+  --slate-300: #A8AEC3;
+
+  /* Semantic tokens */
+  --bg-primary: var(--midnight-900);
+  --bg-secondary: var(--midnight-950);
+  --bg-card: var(--slate-800);
+  --border-color: var(--slate-700);
+
+  --text-primary: var(--cloud-50);
+  --text-secondary: var(--slate-300);
+
+  --accent: var(--violet-600);
+  --accent-hover: var(--violet-300);
+  --premium-accent: var(--gold-400);
+
+  --success: #4CAF86;
+  --warning: #E8B65A;
+  --danger: #E47777;
+  --info: #6DABF5;
+
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-card: 16px;
+  --radius-button: 10px;
+  --radius-input: 10px;
+
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  color-scheme: dark;
+}
+
+/* =========================================
+   LIGHT THEME
+   ========================================= */
+
+[data-theme="light"] {
+  --bg-primary: #F7F6FB;
+  --bg-secondary: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --border-color: #E5E1EF;
+
+  --text-primary: #17152A;
+  --text-secondary: #625E75;
+
+  --accent: #7154D6;
+  --accent-hover: #8064E9;
+  --premium-accent: #96752D;
+
+  --success: #25845D;
+  --warning: #A66B13;
+  --danger: #C34F55;
+  --info: #3477C7;
+
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  color-scheme: light;
+}
+
+/* =========================================
+   BASE RESET
+   ========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* =========================================
+   TYPOGRAPHY
+   ========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 32px;
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: 24px;
+  letter-spacing: -0.6px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* =========================================
+   SCROLLBAR
+   ========================================= */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 20px;
+}
+
+/* =========================================
+   FOCUS ACCESSIBILITY
+   ========================================= */
+
+:focus-visible {
+  outline: 2px solid var(--violet-300);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   RESPONSIVE TYPOGRAPHY
+   ========================================= */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
